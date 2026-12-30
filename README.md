@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Software+Engineer+%7C+Accenture;Full-Stack+Developer;Agentic+AI+%26+Distributed+Systems+Explorer" alt="Typing introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Software+Engineer+%7C+Deloitte;Full-Stack+Developer;Agentic+AI+%26+Distributed+Systems+Explorer" alt="Typing introduction" />
 </div>
 
 # Hi, I'm Sreenivasulu 👋
