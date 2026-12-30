@@ -55,8 +55,8 @@ I build dependable software across the full stack, from polished user experience
 ## GitHub activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sreenu-dev&show_icons=true&hide_border=true&theme=transparent&title_color=58A6FF&icon_color=58A6FF&text_color=8B949E" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sreenu-dev&layout=compact&hide_border=true&theme=transparent&title_color=58A6FF&text_color=8B949E" alt="Top programming languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=sreenu-dev&show_icons=true&hide_border=true&theme=transparent&title_color=58A6FF&icon_color=58A6FF&text_color=8B949E" alt="GitHub statistics" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=sreenu-dev&layout=compact&hide_border=true&theme=transparent&title_color=58A6FF&text_color=8B949E" alt="Top programming languages" />
 </div>
 
 <div align="center">
