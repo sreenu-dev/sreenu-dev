@@ -57,7 +57,7 @@ Software Engineer at Deloitte, building reliable full-stack products across Angu
 - 🏗️ I care about clean architecture, useful APIs, and measurable outcomes
 - 📚 I learn by building and continuously improving working projects
 
-## GitHub activity
+## Commits & active days
 
 <div align="center">
   <img height="165" src="https://github-stats-extended.vercel.app/api?username=sreenu-dev&show_icons=true&hide_border=true&theme=transparent&title_color=58A6FF&icon_color=58A6FF&text_color=8B949E" alt="GitHub statistics" />
@@ -65,5 +65,5 @@ Software Engineer at Deloitte, building reliable full-stack products across Angu
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sreenu-dev&hide_border=true&theme=transparent&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub contribution streak" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sreenu-dev&custom_title=Commits%20and%20active%20days&hide_border=true&theme=github-compact" alt="GitHub commits and active days over the last 31 days" />
 </div>
